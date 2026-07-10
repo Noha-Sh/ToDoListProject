@@ -1,28 +1,54 @@
 # ToDoListProject
 
-A simple To-Do List application built with Java using Object-Oriented Programming (OOP).
+A simple command-line To-Do List application built with Java using Object-Oriented Programming (OOP).
 
 ## Features
 
-- Add a task
+- Add new tasks
 - View all tasks
-- Mark a task as completed
-- Delete a task
+- Mark tasks as completed
+- Delete tasks
 - Prevent duplicate tasks
+- Input validation
 
-## Technologies Used
+## Technologies
 
 - Java
 - Object-Oriented Programming (OOP)
 - Git
 - GitHub
 
-## Future Improvements
+## Project Structure
 
-- Connect with MySQL Database
-- Save tasks permanently
-- Add a graphical user interface (GUI)
+- `Main.java` - Application entry point
+- `Task.java` - Represents a task object
+- `TaskManager.java` - Handles task management logic
+
+## How to Run
+
+1. Compile the project:
+
+   ```bash
+   javac *.java
+   ```
+
+2. Run the application:
+   ```bash
+   java Main
+   ```
+
+## Learning Goals
+
+This project was created to practice:
+
+- Java fundamentals
+- Classes and Objects
+- Methods
+- ArrayList
+- Loops and Conditions
+- Basic Object-Oriented Programming
+- Git & GitHub workflow
 
 ## Author
 
-Noha Shaya
+**Noha Shaya**
